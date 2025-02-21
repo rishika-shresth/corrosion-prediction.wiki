@@ -26,7 +26,7 @@ The dataset includes:
 
 * _Target Variable_: Corrosion Rate (mm/year)
 
-* _Dataset Sources_:[NIMS Corrosion Data Sheet (CoDS)](https://mits.nims.go.jp/index_en.html)
+* _Dataset Sources_:[NIMS Corrosion Data Sheet (CoDS)](https://pmc.ncbi.nlm.nih.gov/articles/PMC7476538/)
                   [Mendeley Corrosion Database](https://data.mendeley.com/datasets/jfn8yhrphd/1)
 
 ***
