@@ -67,8 +67,5 @@ _Execute the Python script_:
 
 python corrosion_prediction.py
 
-_Repository Link_
 
-For more details and access to the project files, visit the GitHub repository:https://github.com/rishika-shresth/corrosion-prediction
 
-***
